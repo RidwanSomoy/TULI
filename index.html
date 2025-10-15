@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be my VALENTINE </title>
+<style>
+    body {
+        margin: 0;
+        font-family: "poppins", sans-serif;
+        background-color: #fff8f5;
+        background-image: 
+    radial-gradient(red 1px, transparent 1px);
+    background-size: 25px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: colum;
+    transition: all 0.3s ease;
+    }
+.container{
+    text-align: center;
+}
+h1 {
+    font-size: 2em;
+    color: #ff2e63;
+    margin-top: 15px;
+}
+.btns {
+    margin-top: 20px;
+}
+button {
+    font-size: 1.2em;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    margin: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#yesbtn {
+    background-color: #00c851;
+    color: white;
+}
+
+#nobtn {
+    background-color: #ff4444;
+    color: white;
+
+}
+
+img {
+    width: 200px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* 2nd page age hidden thakbe*/
+#secondpage {
+    display: none;
+    text-align: center;
+}
+
+#secondpage h1 {
+    color: #e91e63;
+
+}
+</style>
+</head>
+
+<body>
+<div class="container" id="mainpage">
+    <img
+    src="https://media.tenor.com/5XOehZUJ1MAAAAAi/cute-cat-couple.gif" alt="cute GIF">
+<h1>Will you be my "permanent VALOBASHA"?🥺</h1>
+<div class="btns">
+ <button id="yesbtn">HAE😘</button>
+ <button id="nobtn">Na💔</button>
+ </div>
+</div>
+
+<div id="secondpage">
+    <img src="https://media.tenor.com/ujq2yTt6EuoAAAAi/crystal-amaru.gif" alt="biye kor amake">
+    <h1>I LOVE you soooo much. amar pori amar oditiya❤❤❤</h1>
+
+</div>
+
+<script>
+    const yesbtn = 
+document.getElementById("yesbtn");
+    const nobtn = 
+document.getElementById("nobtn");
+    const mainpage = 
+document.getElementById("mainpage");
+    const secondpage = 
+document.getElementById("secondpage");
+
+let noclickcount = 0;
+
+yesbtn.addEventListener("click", () =>
+{
+    mainpage.style.display = "none";
+    secondpage.style.display = "block";
+});
+nobtn.addEventListener("click", () =>
+{
+    noclickcount++;
+    if (noclickcount === 1) {
+        nobtn.textContent = "Tui ki sure?😧";
+        yesbtn.style.transform = "scale(1.2)";
+    }
+    else if (noclickcount === 2) {
+        nobtn.textContent = "Areh! Ami morei jabo😖";
+        yesbtn.style.transform = "scale(1.4)";
+    }
+     else {
+        nobtn.textContent = "Bhai hae bol😭";
+        yesbtn.style.transform = "scale(1.6)";
+    }
+    
+});
+
+</script>
+</body>
+</html>
